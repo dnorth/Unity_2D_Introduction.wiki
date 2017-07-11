@@ -19,6 +19,8 @@ After closing that menu, you should be able to notice those very faint lines sur
 
 Our `spelunky` spritesheet is ready to go! So let's start with the idle state. Drag the `spelunky_0` icon to the scene view right above the platform. Mine is set right on top of my platform at `X: -6, Y: -3.5, Z: 0`.
 
-![Placing the hero](http://i.imgur.com/JZU2wgo.png)
+We also want to make sure to set our Hero's [Sorting Layer](https://github.com/dnorth/Unity_2D_Introduction/wiki/Creating-a-Platform#sorting-layers) to `Player`. 
+
+![Placing the hero](http://i.imgur.com/yqH2IjC.png)
 
 ### Next > [[Setting up Hero Collisions]]
