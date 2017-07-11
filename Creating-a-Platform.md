@@ -21,6 +21,8 @@ Each platform should now have its own box around it, and it's _REALLY_ hard to s
 
 ![Slicing Platforms](http://i.imgur.com/4dGKu0W.png)
 
+## Placing the Platform
+
 Exit the menu. Once you're done being marveled at this awesome tool, click `Apply` (Top right corner) and then close the `Sprite Editor`. 
 
 Now if you look in the `Project` view, you should see your single sprite and if you click on the arrow pointing to the right of the platform sprite, you'll see it is composed of 5 sub-sprites. 
@@ -30,8 +32,14 @@ Let's take the biggest platform, `platform_0` and add that to our scene. You can
 
 ![Platform Scene View](http://i.imgur.com/l97mr9y.png)
 
+## Scene camera view vs. Game camera view
+
 You'll notice that part of the platform is inside the white-outlined camera boundaries and part of it is outside. Hit the `Play` button to see what this translates to once it loads in the game view.
 
 You can see that the camera boundaries translate directly. In the game view, part of the platform is shown, and part of it is not. So if you place your platform on your own, just make sure that you place part of it _SOMEWHERE_ within the camera boundaries. 
 
 ![Platform Game View](http://i.imgur.com/bzeJ9xg.png)
+
+### Next > 
+
+[[Slicing Up our Hero]]
