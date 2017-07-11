@@ -21,3 +21,6 @@ With the `background` image selected in the `Hierarchy` view, look over to the `
 If you click anywhere in the `Scene` view and then scroll out, you can see the entire object that is the same image you had before, but scaled to a larger size.
 
 ![Scaling the background](http://i.imgur.com/FkuVFIV.png)
+
+### Next > 
+[[Creating a Platform]]
