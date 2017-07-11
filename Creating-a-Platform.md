@@ -1,3 +1,5 @@
+### Previous > [[Getting Started]]
+
 ## Platform Setup
 
 Now that we have a background, we're going to want to add some kind of platform for our hero to stand on. Let's go back to the `Sprites` folder in the `Project` view and click on the `platform` sprite. 
@@ -40,6 +42,4 @@ You can see that the camera boundaries translate directly. In the game view, par
 
 ![Platform Game View](http://i.imgur.com/bzeJ9xg.png)
 
-### Next > 
-
-[[Slicing Up our Hero]]
+### Next >  [[Slicing Up our Hero]]
