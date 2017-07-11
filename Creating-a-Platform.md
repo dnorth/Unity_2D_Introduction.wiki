@@ -34,6 +34,28 @@ Let's take the biggest platform, `platform_0` and add that to our scene. You can
 
 ![Platform Scene View](http://i.imgur.com/l97mr9y.png)
 
+## Z-Fighting Problems?! 
+
+At this point in the tutorial, some of you might be saying "Hey I can't see that platform! But I'm following instructions perfectly!". This is because of something called "z-fighting". Basically what is happening is that because we are in a 2D space and don't have any concept of depth, we don't have any guarantee that one image will be rendered (or shown) over the other. 
+
+In order to solve this problem, we need to tell Unity which image we want to "win" (be in front), because if you have this problem then it's probably because the background image is winning over the platform image.
+
+## Sorting Layers
+
+We solve this problem by using something called [Sorting Layers](https://unity3d.com/learn/tutorials/topics/2d-game-creation/sorting-layers). In the `Inspector` tab, under the `Sprite Renderer` component you'll notice a property called `Sorting Layer`. 
+
+Unity has a few setup by default, but for the purpose of this project I have created a few `Sorting Layers` that we will use. For the platform, click `Foreground`. 
+
+Note the order of the sorting layer in the list because this is actually &#x2757; IMPORTANT &#x2757;
+
+Sorting Layers that are higher up on the list are rendered _first_ and sorting layers that are lower on the list are rendered _last_. While it may sound counter-intuitive, the last thing rendered on the page is actually the thing on top.
+
+This means that the `Background` is behind the `Foreground` which is behind the `Player`. 
+
+If you want, you can choose the background image and set its `Sorting Layer` to `Background`. While this one is not _actually_ necessary, (you'll notice the `Default` is behind the background and that's what every image's `Sorting Layer` will be set to if you don't set it explicitly) it is good practice to remember to always set your `Sorting Layer`.
+
+![Sorting Layers](http://i.imgur.com/67Aa4SS.png)
+
 ## Scene camera view vs. Game camera view
 
 You'll notice that part of the platform is inside the white-outlined camera boundaries and part of it is outside. Hit the `Play` button to see what this translates to once it loads in the game view.
