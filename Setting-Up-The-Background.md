@@ -1,3 +1,5 @@
+### Previous > [[Getting Started]]
+
 ## Getting the workspace setup
 
 Let's start off by looking at the `Sprites` folder. We have a few sample sprites to use and for the project we'll only be using the `background`, `platform`, and `spelunky` sprites but the others are provided for convenience if you wanted to enhance the project. 
@@ -22,5 +24,4 @@ If you click anywhere in the `Scene` view and then scroll out, you can see the e
 
 ![Scaling the background](http://i.imgur.com/FkuVFIV.png)
 
-### Next > 
-[[Creating a Platform]]
+### Next > [[Creating a Platform]]
