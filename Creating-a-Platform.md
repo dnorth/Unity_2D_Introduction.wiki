@@ -42,4 +42,4 @@ You can see that the camera boundaries translate directly. In the game view, par
 
 ![Platform Game View](http://i.imgur.com/bzeJ9xg.png)
 
-### Next >  [[Slicing Up our Hero]]
+### Next >  [[Slicing Up Our Hero]]
