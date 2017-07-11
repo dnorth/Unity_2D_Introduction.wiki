@@ -16,5 +16,4 @@ When it loads, you'll be looking at notice that there is a `Completed` folder wh
 
 You should also see `Animations`, `Scenes`, `Scripts`, and `Sprites` folders. This is where we'll add our files while we're working on this project.
 
-### Next >
-[[Setting Up The Background]]
+### Next > [[Setting Up The Background]]
