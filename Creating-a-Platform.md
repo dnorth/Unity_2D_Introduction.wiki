@@ -1,4 +1,4 @@
-### Previous > [[Getting Started]]
+### Previous > [[Setting up the Background]]
 
 ## Platform Setup
 
