@@ -30,3 +30,5 @@ You'll notice a green box form around our hero. Any other collider that touches 
 On the `Box Collider 2D` object in the `Inspector` view, click the button by `Edit Collider`. In your `Scene` view, you'll notice that the green box surrounding your hero now has a few little green `Handles` you can grab and move. This will allow you to manually edit the collision box to just the right size. You can also set it in the options. Mine is set to `Offset -> X: 0, Y: 0` and `Size -> X: 0.45, Y: 0.52`. 
 
 ![Box Collider 2D](http://i.imgur.com/uuQT6aL.png)
+
+### Next > [[Setting Up Platform Collisions]]
