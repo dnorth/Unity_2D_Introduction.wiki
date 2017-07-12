@@ -13,3 +13,5 @@
 
   * ### [[Horizontal Movement]]
   * ### [[Connecting Movement to the Scene]]
+  * ### [[Facing Both Ways]]
+  * ### [[Animating the Walk]]
