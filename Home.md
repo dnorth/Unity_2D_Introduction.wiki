@@ -1,1 +1,15 @@
-Welcome to the Unity_2D_Introduction wiki!
+# Introduction to 2D Unity
+
+## Part 1 - Setting up the Scene
+
+  * ### [[Getting Started]]
+  * ### [[Setting Up The Background]]
+  * ### [[Creating a Platform]]
+  * ### [[Slicing Up Our Hero]]
+  * ### [[Setting Up Hero Collisions]]
+  * ### [[Setting Up Platform Collisions]]
+
+## Part 2 - Movement
+
+  * ### [[Horizontal Movement]]
+  * ### [[Connecting Movement to the Scene]]
