@@ -22,6 +22,6 @@ HUZZAH! He moves! But play around with it for a little bit and you'll notice a f
 2. He stands still while moving, he's moving but not walking!
 3. You can't jump (that's expected since we only got the horizontal input)
 
-To fix number `1`, let's hop back into the movement script. We can have him flip around by editing the transform of the sprite. We will apply a negative scale to the X (horizontal) axis and it will flip the character for us.
+Let's start by tackling problem number `1`.
 
 ### Next > [[Facing Both Ways]] 
