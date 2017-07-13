@@ -52,6 +52,6 @@ Now we can go back to our Unity Editor and hit `Play` since our script is alread
 
 If all goes well, our hero should now flip back and forth when hitting the left and right keys. Now we need to figure out how to get him to actually _look_ like he's walking!
 
-![Ambiturning](some-gif)
+![Ambiturning](https://zippy.gfycat.com/GraciousAmpleLaughingthrush.gif)
 
 ### Next > [[Animating the Walk]]
