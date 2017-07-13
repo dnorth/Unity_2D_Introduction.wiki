@@ -8,13 +8,13 @@ In the `Project` view, click on your `MovementController` script and drag it to 
 If everything is correct up until this point (meaning you don't have any errors indicated by red text in the bottom left of the editor) then you should be able to select your `spelunky_0` Game Object and see the new `Movement Controller (Script)` component in your inspector. 
   * Take note of the `Speed Factor` parameter that is editable in the editor. It shows the default `5` but can be changed to any number to make your hero move faster or slower as you please!
 
-![Connecting Script](some-image)
+![Connecting Script](http://i.imgur.com/Z27WbL2.png)
 
 ## Progress and Problems
 
 Let's click `Play` again and see if our hero can move now! 
 
-![Moving left and right](moving-gif)
+![Moving left and right](https://zippy.gfycat.com/CornyExemplaryFlea.gif)
 
 HUZZAH! He moves! But play around with it for a little bit and you'll notice a few things... 
 
