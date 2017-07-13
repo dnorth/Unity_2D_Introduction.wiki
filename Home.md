@@ -9,9 +9,15 @@
   * ### [[Setting Up Hero Collisions]]
   * ### [[Setting Up Platform Collisions]]
 
-## Part 2 - Movement
+## Part 2 - Walking
 
   * ### [[Horizontal Movement]]
   * ### [[Connecting Movement to the Scene]]
   * ### [[Facing Both Ways]]
   * ### [[Animating the Walk]]
+  * ### [[The Animator Controller]]
+  * ### [[Scripting the Animator State Transitions]]
+
+## Part 3 - Jumping
+
+  * ### [[Jumping Animation]]
