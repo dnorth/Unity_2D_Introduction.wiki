@@ -21,3 +21,10 @@
 ## Part 3 - Jumping
 
   * ### [[Jumping Animation]]
+  * ### [[Scripting the Jump]]
+
+## Part 4 - Camera Control
+
+  * ### [[Scripting Camera Movement]]
+
+
