@@ -1,6 +1,6 @@
 ## Opening the project
 
-First you'll want to clone or download this repository and load it into Unity.
+First you'll want to clone or [download](https://github.com/dnorth/Unity_2D_Introduction/archive/master.zip) this repository and load it into Unity.
 
 You do this by opening your version of Unity and while on the `Projects` page, clicking `OPEN` and finding the filepath where you saved the project.
 
