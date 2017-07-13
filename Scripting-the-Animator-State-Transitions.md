@@ -61,3 +61,5 @@ Save this script, and everything should be connected properly now! Let's press `
 
 It works! If you have the `Animator` view open, you'll notice that it shows you when the transitions are happening. Pretty neat, right? This is also a good way to check if everything is hooked up properly. You can even force transitions to happen manually by changing the parameters by hand.
   * &#x26a0; Warning: Transitioning `playerWalking` manually will not work in our setup. This is because every time we switch it manually, our `MovementController` script is overriding our click. If you want to transition `playerWalking` manually, you'll have to remove the 3rd part of code we added earlier. 
+
+### Next > [[Jumping Animation]]
