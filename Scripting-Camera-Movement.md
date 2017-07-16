@@ -35,6 +35,7 @@ void Update ()
 Here we've:
 1. Defined a public `Transform` called `targetToFollow`. In our case we're going to set this to the hero object in the editor
 2. Updated the position of the transform this script is on (we're going to put it on the `Main Camera`) to be the same as it was before, but just changing the x position to the `targetToFollow`'s x position. 
-        * This will give us the effect of the camera only following the hero when he is moving left and right, and not follow him when he's jumping up and down. 
+        
+    * This will give us the effect of the camera only following the hero when he is moving left and right, and not follow him when he's jumping up and down. 
 
 ### Next > [[Connecting the Camera in the Editor]]
